@@ -1,0 +1,20 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: black;  /* background color*/
+  color: white;
+}
+
+.page,
+.content,
+.page-inner,
+.brand {
+  text-align: right; /* text set right*/
+
+}
+img {   /* setting image settings*/
+  display: block;   
+  width: 506px;
+  height: 375px;
+  object-fit: cover;
+}
